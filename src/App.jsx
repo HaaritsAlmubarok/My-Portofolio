@@ -348,7 +348,7 @@ function App() {
         <div className="project-options">
           <a
             className="project-language-option"
-            href="https://my-habitflow-app.vercel.app/"
+            href="https://my-habitflow.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Open IT projects in a new tab"
